@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "footer-bar": "../../components/footer-bar/footer-bar"
+  }
+}

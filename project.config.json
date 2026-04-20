@@ -1,0 +1,7 @@
+{
+  "setting": {
+    "minifyWXML": true
+  },
+  "compileType": "miniprogram",
+  "simulatorPluginLibVersion": {}
+}

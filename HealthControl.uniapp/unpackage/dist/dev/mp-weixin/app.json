@@ -1,0 +1,28 @@
+{
+  "pages": [
+    "pages/Front/Index",
+    "pages/Front/Login",
+    "pages/Front/Register",
+    "pages/Front/ForgetPassword",
+    "pages/Front/UserCenter",
+    "pages/Front/PasswordEdit",
+    "pages/Front/UserInfoEdit"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "navigationStyle": "custom"
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的效果展示"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+  ],
+  "usingComponents": {}
+}
